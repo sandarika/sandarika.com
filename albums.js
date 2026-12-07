@@ -5,6 +5,17 @@
    link (opens when the card is clicked). */
 window.ALBUMS = [
   {
+    "title": "NITROUS",
+    "artist": "Don Toliver",
+    "year": 2026,
+    "released": "2026-12-03",
+    "favSong": "Let's Get Back",
+    "image": "images/albums/don-toliver-nitrous.jpg",
+    "link": "https://music.youtube.com/browse/MPREb_guBwKxyD5gR",
+    "id": "MPREb_guBwKxyD5gR",
+    "artistId": "UCSzWQmDsKG37iKN2vw1G-2Q"
+  },
+  {
     "title": "Damascus Road",
     "artist": "Josiah Queen",
     "year": 2026,
@@ -104,6 +115,17 @@ window.ALBUMS = [
     "released": "2026-06-12"
   },
   {
+    "title": "Do That Again",
+    "artist": "Malcolm Todd",
+    "year": 2026,
+    "released": "2026-06-03",
+    "favSong": "Malcolm In The Middle",
+    "image": "images/albums/malcolm-todd-do-that-again.jpg",
+    "link": "https://music.youtube.com/browse/MPREb_QctNwXu9OrK",
+    "id": "MPREb_QctNwXu9OrK",
+    "artistId": "UCRLE_fwmN2CQw1vuWPwo6eA"
+  },
+  {
     "title": "HABIBTI (FOMO)",
     "artist": "Drake",
     "year": 2026,
@@ -113,6 +135,17 @@ window.ALBUMS = [
     "id": "MPREb_L2anhKI1Knd",
     "artistId": "UCU6cE7pdJPc6DU2jSrKEsdQ",
     "released": "2026-05-15"
+  },
+  {
+    "title": "The Great Divide: The Last Of The Bugs",
+    "artist": "Noah Kahan",
+    "year": 2026,
+    "released": "2026-04-25",
+    "favSong": "Staying Still",
+    "image": "images/albums/noah-kahan-the-great-divide-the-last-of-the-bugs.jpg",
+    "link": "https://music.youtube.com/browse/MPREb_lGEmdyqhFN5",
+    "id": "MPREb_lGEmdyqhFN5",
+    "artistId": "UCwGXlFP4Ba5do7KoxRJYgVQ"
   },
   {
     "title": "It Is What It Is",
