@@ -148,6 +148,17 @@ window.ALBUMS = [
     "artistId": "UCwGXlFP4Ba5do7KoxRJYgVQ"
   },
   {
+    "title": "Nothing's About to Happen to Me",
+    "artist": "Mitski",
+    "year": 2026,
+    "released": "2026-02-27",
+    "favSong": "Rules",
+    "image": "images/albums/mitski-nothing-s-about-to-happen-to-me.jpg",
+    "link": "https://music.youtube.com/browse/MPREb_sG5DSKTtVhR",
+    "id": "MPREb_sG5DSKTtVhR",
+    "artistId": "UCqqY2nAz23oGDMNdiDzKdsA"
+  },
+  {
     "title": "It Is What It Is",
     "artist": "Thundercat",
     "year": 2020,
@@ -157,27 +168,5 @@ window.ALBUMS = [
     "id": "MPREb_HHmVxwQYip3",
     "artistId": "UCUl7CLMqbyYVb62zJ7nbLfA",
     "released": "2020-04-03"
-  },
-  {
-    "title": "The Divine Feminine (10th Anniversary)",
-    "artist": "Mac Miller",
-    "year": 2026,
-    "favSong": "Cinderella (feat. Ty Dolla $ign)",
-    "image": "images/albums/mac-miller-the-divine-feminine-10th-anniversary.jpg",
-    "link": "https://music.youtube.com/browse/MPREb_n9AIucDSzox",
-    "id": "MPREb_n9AIucDSzox",
-    "artistId": "UC52ZqHVQz5OoGhvbWiRal6g",
-    "released": "2016-09-16"
-  },
-  {
-    "title": "Third Eye Blind",
-    "artist": "Third Eye Blind",
-    "year": 1997,
-    "favSong": "Semi-Charmed Life",
-    "image": "images/albums/third-eye-blind-third-eye-blind.jpg",
-    "link": "https://music.youtube.com/browse/MPREb_U4IU2tONKDR",
-    "id": "MPREb_U4IU2tONKDR",
-    "artistId": "UCBgOvSeegP11m_MIZab9oMg",
-    "released": "1997-04-08"
   }
 ];
